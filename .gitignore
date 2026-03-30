@@ -1,0 +1,14 @@
+# === Pastas do editor ===
+.vscode/
+.idea/
+
+# === Backup local ===
+backup/
+
+# === Sistema operacional ===
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# === Node (caso use futuramente) ===
+node_modules/
